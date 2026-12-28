@@ -25,6 +25,9 @@ l'application.
 3. **Windows** : lancez-le. **Mac** : ouvrez le `.dmg` et glissez
    l'application dans Applications ; la première fois, clic droit dessus →
    **Ouvrir**. **Linux** : décompressez l'archive et lancez `./installer.sh`.
+   Si l'application ne s'ouvre pas, il manque sans doute la bibliothèque **libva**,
+   exigée par Qt pour le son : `sudo apt install libva2 libva-drm2` (Debian,
+   Ubuntu), `sudo dnf install libva` (Fedora) ou `sudo pacman -S libva` (Arch).
 
 Lien permanent vers le dernier installeur Windows :
 <https://github.com/ARP273-ROSE/musicotheque-releases/releases/latest/download/MusicOtheque-Setup.exe>
@@ -117,7 +120,10 @@ the file for your computer: `MusicOtheque-Setup-X.Y.Z.exe` (Windows),
 `MusicOtheque-X.Y.Z-linux-x86_64.tar.gz` or `-arm64` (Linux). No administrator
 password is asked for. Windows may warn about an unsigned installer: **More
 info → Run anyway** (once). On a Mac, the first time, right-click the app →
-**Open**. On Linux, unpack and run `./installer.sh`.
+**Open**. On Linux, unpack and run `./installer.sh`. If the application does
+not open, the **libva** library, which Qt needs for sound, is probably missing:
+`sudo apt install libva2 libva-drm2` (Debian, Ubuntu), `sudo dnf install libva`
+(Fedora) or `sudo pacman -S libva` (Arch).
 
 **Update** — download nothing: MusicOthèque checks for a new version at
 start-up and installs it when you agree. The `musicotheque-app-X.Y.Z.zip`
