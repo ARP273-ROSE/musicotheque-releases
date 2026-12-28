@@ -12,6 +12,13 @@ parlent désormais du « serveur de partage » et de la « bibliothèque partag�
 
 ---
 
+## 3.22.5 — Les mises à jour repassent, le démarrage ne fige plus
+*28 décembre 2026*
+
+- Mises à jour bloquées sur certains Windows : un vieux certificat périmé du magasin de Windows faisait échouer la recherche, et l'application se disait « à jour ». Les certificats périmés sont écartés, des racines de secours sont livrées avec l'application (la vérification reste toujours active), et un échec s'affiche « Impossible de vérifier », avec un bouton vers la page de téléchargement. Si votre ancienne version ne propose rien, installez celle-ci une fois à la main.
+- Démarrage : la fenêtre ne se fige plus pendant le comptage d'une bibliothèque ouverte par le réseau ; la fenêtre des statistiques se calcule en arrière-plan.
+- Rapports d'incident plus justes : un vrai plantage n'est plus passé sous silence, la mise en veille de l'ordinateur n'est plus prise pour un gel, et les rapports restés en attente sont envoyés au lieu d'être effacés.
+
 ## 3.22.4 — Sous le capot, plus sûre
 *24 novembre 2026*
 

@@ -9,6 +9,13 @@ version exists and offers to install it. You have nothing to download.
 
 ---
 
+## 3.22.5 — Updates get through again, no more freeze at start-up
+*28 December 2026*
+
+- Updates blocked on some Windows PCs: an old expired certificate in the Windows store made the check fail, and the application reported it was “up to date”. Expired certificates are now set aside, backup roots ship with the application (verification always stays on), and a failure says “Could not check”, with a button to the download page. If your old version offers nothing, install this one once by hand.
+- Start-up: the window no longer freezes while counting a library opened over the network; the statistics window is computed in the background.
+- More accurate incident reports: a real crash is no longer left out, the computer going to sleep is no longer taken for a freeze, and reports left waiting are sent instead of being erased.
+
 ## 3.22.4 — Safer under the hood
 *24 November 2026*
 
